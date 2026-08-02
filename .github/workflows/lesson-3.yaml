@@ -9,7 +9,7 @@ jobs:
     needs: [function_test]
     runs-on: ubuntu-latest
     defaults:
-        run:
+      run:
         working-directory: frontend
     steps:
       - uses: actions/checkout@v4
