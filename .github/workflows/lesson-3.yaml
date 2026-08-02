@@ -6,10 +6,10 @@ on:
       - lesson-3
 jobs:
   deploy:
+    needs: [function_test]
     runs-on: ubuntu-latest
     defaults:
-      needs: [function_test]
-      run:
+        run:
         working-directory: frontend
     steps:
       - uses: actions/checkout@v4
