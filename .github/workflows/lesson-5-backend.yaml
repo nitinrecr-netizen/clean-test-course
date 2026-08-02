@@ -10,7 +10,7 @@ jobs:
     defaults:
       run:
         working-directory: backend
-    name: Execute the Pycharm security test
+    name: Execute the Pycharm security testing
     steps:
       - uses: actions/checkout@v4
       - name: Run Pycharm Security
